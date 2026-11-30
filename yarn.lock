@@ -317,9 +317,9 @@ __metadata:
   linkType: hard
 
 "@electric-sql/pglite@npm:^0.6.0":
-  version: 0.6.0
-  resolution: "@electric-sql/pglite@npm:0.6.0"
-  checksum: 10c0/925ebc5fc8fce1ba60b5dfa94ca04131db65f73971822e2e22d60d391e3c58ed43aebcd27f2b25bb666fe40047a720471261e8da139554d2b0ceda5f87773620
+  version: 0.6.1
+  resolution: "@electric-sql/pglite@npm:0.6.1"
+  checksum: 10c0/4898b81c35fef671c78ea0867097c399f281f99cb2d2c8a4fed246f12a4e079744613d1901393e95efbc97cc89db354ec1cefb0ae3fcf5e303e5f875c38c9c5d
   languageName: node
   linkType: hard
 
