@@ -317,9 +317,9 @@ __metadata:
   linkType: hard
 
 "@electric-sql/pglite@npm:^0.6.0":
-  version: 0.6.2
-  resolution: "@electric-sql/pglite@npm:0.6.2"
-  checksum: 10c0/e87e9e3774d591d0048a198c1b1260d8b7dddd17f43e3adfe63809e342d3cd04853129a9c94b2709d4321da1d8cac31adfd30662e3103ccdb99a0194f0f65a33
+  version: 0.6.3
+  resolution: "@electric-sql/pglite@npm:0.6.3"
+  checksum: 10c0/e2f0f3d6eb04793d569008baa2704dc9098370aee9aaf53152c8de4e2407dec8b5693a9629e89104195984a6d13fb52191f701fc1a6e2f44dd41535763b6a1bc
   languageName: node
   linkType: hard
 
@@ -5741,9 +5741,9 @@ __metadata:
   linkType: hard
 
 "postgres@npm:^3.4.9":
-  version: 3.4.10
-  resolution: "postgres@npm:3.4.10"
-  checksum: 10c0/eae242057451e3f67bef2acb3e89525b0912403522a1eb56a9b0ae89465c06c1cfed6cd7e1f503c887e2f7673a495d1ce93f5c9093f55eae3b1b9d016ada9502
+  version: 3.4.11
+  resolution: "postgres@npm:3.4.11"
+  checksum: 10c0/a533b36bd8e5309a1eff33d8f3e238bf5dfd6b929b7653fbb5ea34c6ec63e7a1992b162636c31b9f15e11aae727b956fc264cd3fd4095d1547a7b9cda06e2e66
   languageName: node
   linkType: hard
 
