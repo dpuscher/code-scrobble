@@ -1648,13 +1648,13 @@ __metadata:
   linkType: hard
 
 "@playwright/test@npm:^1.64.0":
-  version: 1.65.2
-  resolution: "@playwright/test@npm:1.65.2"
+  version: 1.66.0
+  resolution: "@playwright/test@npm:1.66.0"
   dependencies:
-    playwright: "npm:1.65.2"
+    playwright: "npm:1.66.0"
   bin:
     playwright: cli.js
-  checksum: 10c0/2f81480327d251b20bc25c5cf2893cc7811f8247fbfde1c72ab5c4ae8ac18a206131c125563ca84dbd6eb363f11ea6cf0e199740d62b776ceee66f2c93c01676
+  checksum: 10c0/506a1a4d4edced164783399aa92238cd71bca78ad8d420f29c2cdb4708ca670709e87f3ba31902fb9fc018060170d3fb0afc3e809531295cbdb92812ad853433
   languageName: node
   linkType: hard
 
@@ -2062,7 +2062,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/emscripten@npm:^1.41.6":
+"@types/emscripten@npm:>=1.39.11":
   version: 1.41.6
   resolution: "@types/emscripten@npm:1.41.6"
   checksum: 10c0/b51a730b6cb2848ac5e3f0536707bf656b6887be21f20e96b01e74a59ed52319dd0942f49b1072b1ca6d38df19e2d633f540df54d6ba1f7216be14af7373a41f
@@ -2961,7 +2961,7 @@ __metadata:
     typescript: "npm:~6.0.3"
     vite: "npm:^8"
     vitest: "npm:^5.0.0"
-    zxing-wasm: "npm:3.1.8"
+    zxing-wasm: "npm:3.1.9"
   languageName: unknown
   linkType: soft
 
@@ -5680,23 +5680,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"playwright-core@npm:1.65.2":
-  version: 1.65.2
-  resolution: "playwright-core@npm:1.65.2"
+"playwright-core@npm:1.66.0":
+  version: 1.66.0
+  resolution: "playwright-core@npm:1.66.0"
   bin:
     playwright-core: cli.js
-  checksum: 10c0/046623f10fcc617d85c363e0d5279bac2dba6929fe168c9ef468ca9a19acded9bb9dcb3281750820446ca2c247d89bcb224e2e6fc522187079d177e0ecf94fef
+  checksum: 10c0/10db7b6261ce140aed0be988c7d461e7c07b3d280f3a1c8b2c08c9fc8adb95ac3b4a211c6a43be1b84f2f373c9fff6a7d43c7df90dd08ae60dc2bdef99a1af5d
   languageName: node
   linkType: hard
 
-"playwright@npm:1.65.2":
-  version: 1.65.2
-  resolution: "playwright@npm:1.65.2"
+"playwright@npm:1.66.0":
+  version: 1.66.0
+  resolution: "playwright@npm:1.66.0"
   dependencies:
-    playwright-core: "npm:1.65.2"
+    playwright-core: "npm:1.66.0"
   bin:
     playwright: cli.js
-  checksum: 10c0/ba310775eafdc811a7c9c86c30eb058b3b062d6748618ebcef195d84ceb74dd7e4816f7162b7b61a06467d185f8d3ee144895fc9f28e30104c671d0b996954f4
+  checksum: 10c0/5d1747bb6f1a51cd0b684ee2f9cdd78c4146e166a9e2619066c66b14fbfc76d15faa4bd744c02ca16a3a9d4e4c39c1541e1d6cc84c37116dbaf25d6c68678932
   languageName: node
   linkType: hard
 
@@ -7260,13 +7260,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"zxing-wasm@npm:3.1.8":
-  version: 3.1.8
-  resolution: "zxing-wasm@npm:3.1.8"
+"zxing-wasm@npm:3.1.9":
+  version: 3.1.9
+  resolution: "zxing-wasm@npm:3.1.9"
   dependencies:
-    "@types/emscripten": "npm:^1.41.6"
+    "@types/emscripten": "npm:>=1.39.11"
   peerDependencies:
-    "@types/emscripten": ">=1.39.6"
-  checksum: 10c0/762e5a264d36c7678b49a8980d71e8492ec597f22ea301fd78e66d4bc15269cfbbc89db718d751aed4505212783d8e97beb7870448ea2f84ec59d00822892f0c
+    "@types/emscripten": ">=1.39.11"
+  checksum: 10c0/6a8093785a2385d127945e7fcb69e60dc68ecccd0552e67b073777f55afe9de4e283ef51357d8c67cc672f1e369af8019ff69be5573997d0fae7082d8acecfcf
   languageName: node
   linkType: hard
