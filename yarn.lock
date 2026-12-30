@@ -2951,7 +2951,7 @@ __metadata:
     mongodb: "npm:^7.0.0"
     next: "npm:^16.4.1"
     nprogress: "npm:^0.2.0"
-    postgres: "npm:^3.4.9"
+    postgres: "npm:^4.0.0"
     react: "npm:^19.3.0"
     react-dom: "npm:^19.3.0"
     react-icons: "npm:^5.7.0"
@@ -5740,10 +5740,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postgres@npm:^3.4.9":
-  version: 3.4.12
-  resolution: "postgres@npm:3.4.12"
-  checksum: 10c0/db75b4c1dcacc25be45ea327a2285311e210d6919083f82d6ac16d1472cfe761e4f34b14010e626f5cc3bc7eb27e378a68efeec00181a31df4a86a5579d1249e
+"postgres@npm:^4.0.0":
+  version: 4.4.0
+  resolution: "postgres@npm:4.4.0"
+  checksum: 10c0/f1d7918aea303abb230c1f46844b99694c4816ac5d9753e6c777d50f6f088a02cda682f2a6e5ec3f92a3777a68f472d4e3c33ead2f46382ad218e2c203575314
   languageName: node
   linkType: hard
 
